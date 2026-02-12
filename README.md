@@ -1,5 +1,4 @@
 # Bharat Stocks — Comprehensive Project Documentation
----
 
 ## 1. Introduction
 
