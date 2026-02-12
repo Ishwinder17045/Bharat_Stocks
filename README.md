@@ -1,8 +1,4 @@
 # Bharat Stocks — Comprehensive Project Documentation
-
-> This README is written as a detailed project-report style document.  
-> It consolidates and explains all known behavior from the existing project README and structure, and is suitable for inclusion in a formal project report.
-
 ---
 
 ## 1. Introduction
